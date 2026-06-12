@@ -1,0 +1,29 @@
+bugs = []
+
+while True:
+    print("\n=== BUG TRACKER ===")
+    print("1. Add Bug")
+    print("2. View Bugs")
+    print("3. Exit")
+
+    choice = input("Choose an option: ")
+
+    if choice == "1":
+        bug = input("Enter bug description: ")
+        bugs.append(bug)
+        print("Bug added!")
+
+    elif choice == "2":
+        if len(bugs) == 0:
+            print("No bugs recorded.")
+        else:
+            print("\nCurrent Bugs:")
+            for bug in bugs:
+                print("-", bug)
+
+    elif choice == "3":
+        print("Goodbye!")
+        break
+
+    else:
+        print("Invalid option.")
